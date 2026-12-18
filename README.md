@@ -1,6 +1,6 @@
 ## Hi there 👋
 ### New Project For GTA 6
-[![KingTR4K](https://vercel.app)](https://github.com/trenjamin/KingTR4K)
+**[KingTR4K](https://github.com/trenjamin/KingTR4K)** — A high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher.
 
 `#101 global hackerone` // `maldev` // `reverse engineering` // `cloud infrastructure` // `Google: trenjamin hacker one`
 
